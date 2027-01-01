@@ -23,7 +23,14 @@
 hs_err_pid*
 replay_pid*
 
-### Gradle ###
-.gradle/
+# Gradle
+bin/
 build/
-!gradle/wrapper/gradle-wrapper.jar
+.gradle
+.gradletasknamecache
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Visual Studio Code
+.vscode/
+.code-workspace
