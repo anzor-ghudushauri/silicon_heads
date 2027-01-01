@@ -4,17 +4,17 @@
 package silicon_heads;
 
 import javafx.application.Application;
+import java.io.IOException;
+import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
 public class App extends Application{
 
     @Override
-    public void start(Stage stage) {
-        Label label = new Label("Hello JavaFX!");
-
-        Scene scene = new Scene(label, 400, 300);
+    public void start(Stage stage) throws IOException{
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/gui.fxml"));
+        Scene scene = new Scene(fxmlLoader.load(), 595, 400);
 
         stage.setTitle("My JavaFX Application");
         stage.setScene(scene);
