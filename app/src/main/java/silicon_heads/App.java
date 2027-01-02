@@ -19,9 +19,13 @@ public class App extends Application{
         stage.setTitle("My JavaFX Application");
         stage.setScene(scene);
         stage.show();
+
     }
 
     public static void main(String[] args) {
         launch(args);
+        guiController controller = new guiController();
+        controller.initialize();
+
     }
 }

@@ -3,20 +3,19 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.shape.Rectangle?>
 
-
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="595.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="595.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="silicon_heads.guiController">
    <children>
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="85.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="170.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="255.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="340.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="425.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="510.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="53.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="140.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="310.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="395.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
-      <Rectangle arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="480.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
+      <Rectangle fx:id="key0" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key1" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="85.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key2" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="170.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key3" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="255.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key4" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="340.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key5" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="425.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key6" arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="400.0" layoutX="510.0" stroke="BLACK" strokeType="INSIDE" width="85.0" />
+      <Rectangle fx:id="key7" arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="53.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
+      <Rectangle fx:id="key8" arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="140.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
+      <Rectangle fx:id="key9" arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="310.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
+      <Rectangle fx:id="key10" arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="395.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
+      <Rectangle fx:id="key11" arcHeight="5.0" arcWidth="5.0" height="250.0" layoutX="480.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
    </children>
 </Pane>
